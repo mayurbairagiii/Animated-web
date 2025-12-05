@@ -1,0 +1,205 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.section1 {
+    height: 100%;
+    padding: 30px 50px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .part2 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 18px;
+}
+
+nav h1 {
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+nav button {
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    border: 1px solid #000;
+}
+
+.part2 h4 {
+    font-weight: 600;
+}
+
+nav h1 i {
+    font-size: 35px;
+    rotate: 45deg;
+}
+
+.center {
+    height: 70%;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-part1 {
+    width: 50%;
+    height: 90%;
+}
+
+.center-part2 {
+    width: 50%;
+    height: 90%;
+}
+
+.center-part1 h1 {
+    width: 80%;
+    font-size: 60px;
+
+}
+
+.center-part1 p {
+    width: 60%;
+    margin-top: 25px;
+}
+
+
+.center-part1 button {
+    margin-top: 25px;
+    padding: 12px 50px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+
+.center-part2 img {
+    height: 80%;
+}
+
+.scrollingbar {
+    display: flex;
+    height: 75px;
+    justify-content: space-between;
+}
+
+.scrollingbar .notion-img {
+    height: 40px;
+    margin-top: 20px;
+}
+
+.scrollingbar .amazon-img {
+    margin-top: 15px;
+}
+
+
+.service-sec {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.service-sec h2 {
+    font-size: 25px;
+    background-color: #bcd85f;
+    padding: 5px 8px;
+    border-radius: 3px;
+}
+
+.service-sec p {
+    width: 45%;
+}
+
+.box-container {
+    height: 80%;
+    width:100%;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0px;
+}
+
+.card {
+    height: 35%;
+    width: 44%;
+    border: 3px solid black;
+    border-radius: 20px;
+    box-shadow: 0px 8px 0px black;
+    background-color: #fff;
+    display: flex;
+    padding: 30px
+}
+
+.card-sec1 {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-sec2 {
+    height: 100%;
+    width: 50%;
+}
+
+.card-sec2 img {
+    height: 100%;
+}
+
+.card-sec1 h2 {
+    font-size: 30px;
+}
+
+.card-sec1 h4 i {
+    color: white;
+    background-color: black;
+    padding: 5px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.card2-black {
+    background-color: #111;
+}
+.card2-black h2 {
+    background-color: white;
+    width: 60%;
+    font-size: 30px;
+}
+
+.card2-black h4 i {
+    background-color: white;
+    color: black;
+}
+
+.card1-white h2 {
+    background-color: #bcd85f;
+    width: 70%;
+}
+
