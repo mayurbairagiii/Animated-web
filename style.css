@@ -203,3 +203,168 @@ nav h1 i {
     width: 70%;
 }
 
+
+
+/* =========================
+   LAPTOP ↓ (max-width: 1200px)
+========================= */
+@media (max-width: 1200px) {
+
+  .center-part1 h1 {
+    font-size: 50px;
+  }
+
+  .center-part2 img {
+    height: 70%;
+  }
+
+  .card {
+    width: 48%;
+  }
+}
+
+/* =========================
+   TABLET ↓ (max-width: 992px)
+========================= */
+@media (max-width: 992px) {
+
+  nav .part2 {
+    gap: 25px;
+    font-size: 16px;
+  }
+
+  .center {
+    flex-direction: column;
+    gap: 30px;
+    height: auto;
+  }
+
+  .center-part1,
+  .center-part2 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .center-part1 h1 {
+    width: 100%;
+    font-size: 45px;
+  }
+
+  .center-part1 p {
+    width: 80%;
+    margin: 20px auto;
+  }
+
+  .center-part2 img {
+    height: 300px;
+  }
+
+  .service-sec p {
+    width: 70%;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+  }
+}
+
+/* =========================
+   MOBILE ↓ (max-width: 768px)
+========================= */
+@media (max-width: 768px) {
+
+  .section1 {
+    padding: 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav h1 {
+    font-size: 28px;
+  }
+
+  nav button {
+    padding: 10px 16px;
+  }
+
+  .part2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .center-part1 h1 {
+    font-size: 36px;
+  }
+
+  .center-part1 p {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .scrollingbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+  }
+
+  .service-sec {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .service-sec p {
+    width: 100%;
+  }
+
+  .box-container {
+    padding: 20px 0px;
+  }
+
+  .card {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card-sec1,
+  .card-sec2 {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-sec2 img {
+    height: 200px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE ↓ (max-width: 480px)
+========================= */
+@media (max-width: 480px) {
+
+  nav h1 {
+    font-size: 24px;
+  }
+
+  .center-part1 h1 {
+    font-size: 28px;
+  }
+
+  .center-part1 button {
+    padding: 10px 35px;
+  }
+
+  .card-sec1 h2 {
+    font-size: 22px;
+  }
+}
+
+
+
